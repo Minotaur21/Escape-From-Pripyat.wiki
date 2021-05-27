@@ -148,7 +148,7 @@ You can now change all other settings as you'd like, but do not touch the settin
 
 - After you start a new game, open Settings -> Gameplay -> Progression diff, and turn ON 'Full-percentage system for parts'.
 
-**You are now finished installing EFP. Please read below for important information.**
+**You are now finished installing EFP. Please read the #download-links channel in the Discord server for any updates and fixes. All important things will be pinned in that channel. Read below for some important information.**
 
 In Escape from Pripyat (EFP), lots of things were changed from Vanilla Anomaly.
 
