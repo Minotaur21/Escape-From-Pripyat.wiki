@@ -1,9 +1,9 @@
 ### This guide will try to explain some of the game mechanics in EFP that are different than in Vanilla Anomaly.
 
-**Use Ctrl+F to search for specific things if you don't want to read through the whole thing.**
+**Use Ctrl+F to search for specific features if you don't want to read through the whole guide, though I recommend you at least skim the guide for better understanding.**
 
-- We use the [EFT MEDIC ITEM OVERHAUL](https://www.moddb.com/mods/stalker-anomaly/addons/eft-medic-item-overhaul-for-151) mod for our health screen and medical items:
-   - In EFP you have your normal health but on top of that each of your limbs (head, torso, arms, legs) now has its own health pool. The health screen can be opened by pressing 'H'. You can also see this screen when you open your inventory.
+- We use the [EFT Medic Item Overhaul](https://www.moddb.com/mods/stalker-anomaly/addons/eft-medic-item-overhaul-for-151) mod for our health screen and medical items:
+   - In EFP you have your normal health, but on top of that each of your limbs (head, torso, arms, legs) now has its own health pool. The health screen can be opened by pressing 'H'. You can also see this screen when you open your inventory.
    - If you're hurt, your skeleton will fill with a red meter, and this is your overall damage meter. If your skeleton becomes completely red, then you die.
    - Each individual limb also has its own health meter, green means real health and red means temporary health boost. Limb health will only be restored with specific items or with sleep.
    - If your head or torso meter reaches zero you will die. If you want to repair your head or torso, you will need to use a CMS Kit. The CMS Kit will repair both your head and torso by a significant amount per use.
