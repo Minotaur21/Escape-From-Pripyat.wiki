@@ -6,6 +6,6 @@
 
 ## [Installation Guide](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Installation-Guide)
 
-## [Support](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Performance-Help)
+## [Performance Help](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Performance-Help)
 
 ## [Credits](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Credits)
