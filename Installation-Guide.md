@@ -20,6 +20,8 @@ This guide will teach you how to set everything up from scratch. Be sure to read
 
 **IF YOU DOWNLOADED THE "MODPACK-ONLY" VERSION, READ THE REST OF THE INSTALLATION GUIDE ON THIS PAGE:**
 
+**Video walkthrough of the installation process here:** https://youtu.be/PNcaTOGywLU
+
 ### (Step 1.)
 
 - Download Anomaly and extract it into a BRAND NEW FOLDER. You CANNOT use your old Anomaly installation folder for this modpack, even if you deleted all your mods. If you have the "Anomaly-1.5.1.2.7z" file downloaded, then extract it into an empty folder. Name your folder something convenient, I will now refer to this folder as your "Anomaly folder".
