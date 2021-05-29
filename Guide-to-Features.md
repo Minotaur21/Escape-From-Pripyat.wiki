@@ -51,7 +51,6 @@
        - When you hover your mouse over ammunition in your inventory, a tooltip will show you the armor penetration statistic. Armor penetration stat uses the Russian BR classification: BR1 - BR2 = penetrate light armors, BR3 - BR4 = penetrate medium armors, BR5 - BR6 = penetrate heavy armors.
    - Grok's Ballistic Overhaul also changes how penetration and damage against enemies works.
        - Enemies now have separate armor pools for each of their body parts. If you want to damage an enemy, you need to either wear down the armor of a body part (by continuing to fire at the body part with non-penetrating ammo) or you can bypass their armor by firing penetrating ammo (see the BR values written above). Since each body part has its own armor pool, it is best if you focus your fire at a specific body part.
-vanilla ammo But in EFPAmmo type is now extremely important against armor. Bullets need to break an NPC's armor before you deal damage to them.
    - Bullets can still cause some concussion damage that staggers enemies, but it is nerfed heavily. Also keep in mind that an enemy's legs will usually have less armor than the rest of their body parts.
 
 ### Crafting Changes:
