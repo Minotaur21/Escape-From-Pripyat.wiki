@@ -1,5 +1,7 @@
 # Escape From Pripyat, for S.T.A.L.K.E.R ANOMALY
-### Escape From Pripyat (EFP) is a hardcore pack and modlist for Stalker Anomaly. EFP features mods which add semi-realistic gameplay elements in a manner similar to tough first-person shooters such as Escape From Tarkov.
+### Escape From Pripyat (EFP) is a hardcore pack and modlist for Stalker Anomaly.
+
+**EFP features mods which add semi-realistic gameplay elements in a manner similar to tough first-person shooters such as Escape From Tarkov.**
 
 **Although EFP is by no means an alternative to Tarkov single-player, it certainly draws inspiration from EFT in more than name only.**
 - Combat is challenging, enemies are smarter, and the Zone is worthy of fear.
