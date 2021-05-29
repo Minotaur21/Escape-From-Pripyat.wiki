@@ -12,7 +12,7 @@ This guide will teach you how to set everything up from scratch. Be sure to read
    - https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
 
 **IF YOU HAVE DOWNLOADED THE "SEMI-REPACK" VERSION FROM THE DISCORD, THEN USE THIS INSTALLATION GUIDE LINKED BELOW**:
-- https://drive.google.com/file/d/1tPv980DJlgbsckfms89m1Hhf62hNYpS4/view?usp=sharing
+- Link to the guide: https://drive.google.com/file/d/1tPv980DJlgbsckfms89m1Hhf62hNYpS4/view?usp=sharing
 - It is called a "semi-repack" instead of a repack because Anomaly and a couple of mods are not included in the download file, at the request of authors. The guide will provide links to download these things yourself as well as details on how to install them correctly.
 - **Before you start EFP through Mod Organizer for the first time**, run vanilla Anomaly by launching AnomalyLauncher.exe from within your Anomaly Game Folder. This will make sure you have the correct settings and won't crash when try to launch EFP the first time. After you launch vanilla and load into the main menu, exit and run EFP through Mod Organizer. You will now be able to launch EFP through Mod Organizer without problems.
 - If you are on Windows 7 and your Anomaly game is not showing up in Mod Organizer when you need to "select a game to manage", you will first need to install this Windows 7 security update from here: [https://www.microsoft.com/en-us/download/details.aspx?id=47442](https://www.microsoft.com/en-us/download/details.aspx?id=47442)
