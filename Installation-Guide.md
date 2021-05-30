@@ -24,7 +24,7 @@ This guide will teach you how to set everything up from scratch. Be sure to read
 
 ### (Step 1.)
 
-- Download Anomaly and extract it into a BRAND NEW FOLDER. You CANNOT use your old Anomaly installation folder for this modpack, even if you deleted all your mods. If you have the "Anomaly-1.5.1.2.7z" file downloaded, then extract it into an empty folder. Name your folder something convenient, I will now refer to this folder as your "Anomaly folder".
+- Download Anomaly and extract it into a BRAND NEW FOLDER located near the root of your drive. For example, if you want to install it to your "C:" drive, you should extract it to "C:\Games\Anomaly". You CANNOT use any of your old Anomaly installation folders for this modpack, even if you deleted all your mods; you need to install Anomaly again or you will run into errors. I will now refer to this folder as your "Anomaly folder".
    - Here is the link to the correct Anomaly download: https://www.moddb.com/mods/stalker-anomaly/downloads/stalker-anomaly-151
 
 ### (Step 2.)
@@ -37,7 +37,7 @@ This guide will teach you how to set everything up from scratch. Be sure to read
 
 - Download Mod Organizer (also known as MO2) using this link: https://github.com/ModOrganizer2/modorganizer/releases/download/v2.4.1/Mod.Organizer-2.4.1.7z
 
-- After you finish downloading Mod Organizer, extract it to the lowest possible level of your drive. For example, if you want to install it to your "C:" drive, you should extract it to "C:\EFP" NOT to "C:\Games\EFP" or to any other folder. This is because Mod Organizer won't function correctly if it's located within too many folders. Also, DO NOT extract it into your Anomaly folder! Rename this newly extracted folder something short and convenient. This is where we will be storing our mod files. I will refer to this folder as the "MO2 folder".
+- After you finish downloading Mod Organizer, extract it to the lowest possible level of your drive. For example, if you want to install it to your "C:" drive, you should extract it to "C:\Games\EFP". This is because Mod Organizer won't function correctly if it's located within too many folders. Also, DO NOT extract it into your Anomaly folder! Rename this newly extracted folder something short and convenient. This is where we will be storing our mod files. I will refer to this folder as the "MO2 folder".
 
 ### (Step 4.)
 
@@ -65,7 +65,7 @@ This guide will teach you how to set everything up from scratch. Be sure to read
 
 - REQUIRED: Download [Grok's Balanced Overhaul Of Ballistic System](https://www.moddb.com/mods/stalker-anomaly/addons/100-groks-ballistics-overhaul-eft-like) (it also might be named differently but that's ok). After you download it, extract it and again look for the folder that is named "00. Grok's...". Move this folder into the "mods" folder that's inside your MO2 folder. So for example if my MO2 folder is named "MO2" then I would move "Grok's Craft and Repair Overhaul - Complete" into MO2 -> mods so that the folder structure would look like [MO2\mods\Grok's Craft...]. You do not need to move any other files or folders from this download.
 
-- Restart MO2, and you will find the mods you just added at the bottom of the list. Move these mods to the top of the list and place them directly underneath the section that says "-- Grok Mods Go Here --". Checkmark the boxes next to these three mods so that they are activated.
+- Restart MO2, and you will find the mods you just added at the bottom of the list. Move these mods to the top of the list and place them directly underneath the section that says "-- Grok Mods Go Here --". Checkmark the boxes next to these mods so that they are activated.
    - If you can't find these mods at the bottom, press the button that says "Priority" near the top of MO2 until the priority number '0' is at the top of the list (if you can't find the priority tab, make the MO2 window bigger and expand the left-panel by dragging the divider in the center).
 
 - OPTIONAL: Download [Dynamic NOCTURNAL Mutants](https://www.moddb.com/mods/stalker-anomaly/addons/dynamic-nocturnal-mutants-v09b-for-all-anomaly-versions) (it might be named differently but that's ok). Create an empty folder on your desktop and name this folder "Dynamic Nocturnal Mutants". Extract the file you downloaded and look inside for a "gamedata" folder. Place this gamedata folder into the "Dynamic Nocturnal Mutants" folder you just created. Finally place this "Dynamic Nocturnal Mutants" folder you created into the "mods" folder that's inside your MO2 folder. For example the folder structure should look like [MO2\mods\Dynamic Nocturnal Mutants\gamedata]. You do not need to move any other files or folders from this download.
