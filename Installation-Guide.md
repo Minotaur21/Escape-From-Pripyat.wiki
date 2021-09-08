@@ -1,3 +1,4 @@
+### **Before you install EFP for the first time, run vanilla Anomaly by launching AnomalyLauncher.exe from within your Anomaly Game Folder and pressing Play.**
 ### REMEMBER, TO PLAY EFP YOU NEED TO START THE GAME FROM INSIDE THE MOD ORGANIZER APPLICATION.
 
 This guide will teach you how to set everything up from scratch. Be sure to read the notes at the end as well.
@@ -14,7 +15,8 @@ This guide will teach you how to set everything up from scratch. Be sure to read
 **IF YOU HAVE DOWNLOADED THE "SEMI-REPACK" VERSION FROM THE DISCORD, THEN USE THIS INSTALLATION GUIDE LINKED BELOW**:
 - Link to the guide: https://drive.google.com/file/d/1tPv980DJlgbsckfms89m1Hhf62hNYpS4/view?usp=sharing
 - It is called a "semi-repack" instead of a repack because Anomaly and a couple of mods are not included in the download file, at the request of authors. The guide will provide links to download these things yourself as well as details on how to install them correctly.
-- **Before you start EFP through Mod Organizer for the first time**, run vanilla Anomaly by launching AnomalyLauncher.exe from within your Anomaly Game Folder. This will make sure you have the correct settings and won't crash when try to launch EFP the first time. After you launch vanilla and load into the main menu, exit and run EFP through Mod Organizer. You will now be able to launch EFP through Mod Organizer without problems.
+### **Again, before you start EFP for the first time, run vanilla Anomaly by launching AnomalyLauncher.exe from within your Anomaly Game Folder and pressing Play.**
+- This will make sure you have the correct settings and won't crash when try to launch EFP the first time. After you launch vanilla and load into the main menu, exit and run EFP through Mod Organizer. You will now be able to launch EFP through Mod Organizer without problems.
 - If you are on Windows 7 and your Anomaly game is not showing up in Mod Organizer when you need to "select a game to manage", you will first need to install this Windows 7 security update from here: [https://www.microsoft.com/en-us/download/details.aspx?id=47442](https://www.microsoft.com/en-us/download/details.aspx?id=47442)
 - If you are running Windows Insider mode, you will need to use this fix for MO2 to load your files correctly. Extract this download and place its files inside your ModOrganizer folder: https://github.com/ModOrganizer2/modorganizer/files/6160977/usvfs-insider-v2.zip
 
@@ -26,6 +28,8 @@ This guide will teach you how to set everything up from scratch. Be sure to read
 
 - Download Anomaly and extract it into a BRAND NEW FOLDER located near the root of your drive. For example, if you want to install it to your "C:" drive, you should extract it to "C:\Games\Anomaly". You CANNOT use any of your old Anomaly installation folders for this modpack, even if you deleted all your mods; you need to install Anomaly again or you will run into errors. I will now refer to this folder as your "Anomaly folder".
    - Here is the link to the correct Anomaly download: https://www.moddb.com/mods/stalker-anomaly/downloads/stalker-anomaly-151
+
+### **Again, before you install EFP for the first time, run vanilla Anomaly by launching AnomalyLauncher.exe from within your Anomaly Game Folder and pressing Play.**
 
 ### (Step 2.)
 
