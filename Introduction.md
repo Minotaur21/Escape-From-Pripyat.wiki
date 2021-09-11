@@ -17,8 +17,8 @@ EFP is made to be modular, meaning that you can remove mods or add new mods easi
 
 **Gameplay videos, courtesy of "4K HDR RTX Gaming & Benchmark Channel", who plays with extreme spawn numbers and additional texture mods:**
 
-https://youtu.be/6FyMxvFz4sU
+https://youtu.be/gSQagmFbhmE
 
-https://youtu.be/mxNTSWY_5AQ
+https://youtu.be/GVFhQkdiTz8
 
 This pack was first inspired by the Agressor Modpack, created by "Waw raw": [https://youtu.be/RAX_0GMzljE](https://youtu.be/RAX_0GMzljE)
