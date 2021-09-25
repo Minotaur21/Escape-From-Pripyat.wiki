@@ -15,10 +15,11 @@ EFP is made to be modular, meaning that you can remove mods or add new mods easi
 - Each mod is separated into its own folder, and each patch or edit provided by EFP is separated from the mods it overwrites. This makes it easier for you to customize your experience how you'd like.
 - Our Discord is active and contains guides on how to remove mod groups as well as how to add new mods and manage mod conflicts.
 
-**Gameplay videos, courtesy of "4K HDR RTX Gaming & Benchmark Channel", who plays with extreme spawn numbers and additional texture mods:**
+**EFP 3.0 preview channel, using BRUTAL settings:**
+https://youtu.be/mUXZ2hdlsQw
 
+**Additional gameplay videos, courtesy of "4K HDR RTX Gaming & Benchmark Channel":**
 https://youtu.be/gSQagmFbhmE
+https://youtu.be/q6-uqs7Jm2c
 
-https://youtu.be/GVFhQkdiTz8
-
-This pack was first inspired by the Agressor Modpack, created by "Waw raw": [https://youtu.be/RAX_0GMzljE](https://youtu.be/RAX_0GMzljE)
+This pack was first inspired by the Agressor Modpack, created by "Waw raw": https://youtu.be/RAX_0GMzljE
