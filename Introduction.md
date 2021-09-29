@@ -18,7 +18,7 @@ EFP is made to be modular, meaning that you can remove mods or add new mods easi
 **EFP 3.0 preview channel, using BRUTAL settings:**
 https://youtu.be/mUXZ2hdlsQw
 
-**Additional gameplay videos, courtesy of "4K HDR RTX Gaming & Benchmark Channel":**
+**Additional UHD gameplay videos, courtesy of "4K HDR RTX Gaming & Benchmark Channel":**
 https://youtu.be/gSQagmFbhmE
 https://youtu.be/q6-uqs7Jm2c
 
