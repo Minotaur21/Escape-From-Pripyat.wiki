@@ -26,7 +26,7 @@
 	 - **DO NOT CREATE THE EFP FOLDER INSIDE YOUR USER FOLDERS! User folders include Downloads, Desktop, Documents, etc. YOU WILL CRASH IF YOU PLACE EFP INTO THESE FOLDERS.**
 - Open the Anomaly .7z file with 7zip
 - Move everything that's inside that Anomaly .7z into the EFP folder you just made.
-- **You need to start the vanilla game once from the EFP folder** so that your settings files are created. To do this correctly, find AnomalyLauncher.exe in the EFP folder and run it. When the launcher shows up, click Play to start the vanilla game. Quit the game once you reach the main menu.
+- **You need to start the vanilla game in DEBUG MODE once from the EFP folder** so that your settings files are created. To do this correctly, find AnomalyLauncher.exe in the EFP folder and run it. When the launcher shows up, turn on the debug mode option near the left, and click Play to start the vanilla game. Quit the game once you reach the main menu.
 
 ### (Step 2.) Installing EFP
 
