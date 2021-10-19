@@ -43,10 +43,8 @@ Bazingarrey
 BudBone
 - [BaS & Magazines New Game Loadout Patch](https://www.moddb.com/mods/stalker-anomaly/addons/bas-magazines-new-game-loadout-patch)
 
-bmblbx176
-- [Dynamic Mutants](https://www.moddb.com/mods/stalker-anomaly/addons/dynamic-mutants-v14-for-anomaly-151/)
-- [Dynamic NOCTURNAL Mutants](https://www.moddb.com/mods/stalker-anomaly/addons/dynamic-nocturnal-mutants-v09b-for-all-anomaly-versions)
-- [Dynamic Stalkers - GUARDS](https://www.moddb.com/mods/stalker-anomaly/addons/dynamic-stalkers-guards-v10-for-anomaly-151)
+Blackgrowl
+- [Alternative Icons](https://www.moddb.com/mods/stalker-anomaly/addons/alticons)
 
 bvcx
 - Campfire Dialogue Script Edit - Posted to Discord
@@ -228,9 +226,6 @@ Solarint
 
 Souvlakii
 - [Escape from Tarkov Footsteps and Tinnitus replacers](https://www.moddb.com/mods/stalker-anomaly/addons/escape-from-tarkov-footsteps-and-tinnitus-replacers)
-
-Strogglet15
-- [Alternative Icons](https://www.moddb.com/mods/stalker-anomaly/addons/alticons)
 
 swergdach
 - [Artefact renovation](https://www.moddb.com/mods/stalker-anomaly/addons/artefact-renovation)
