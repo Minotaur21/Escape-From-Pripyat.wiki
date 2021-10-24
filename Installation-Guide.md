@@ -37,13 +37,14 @@
 
 - Open the `Escape From Pripyat 2.0.7z` modpack with 7zip. You will see two folders named `move_contents_into_Anomaly_folder` and `move_contents_into_MO2_folder`
      - Open the `move_contents_into_Anomaly_folder` and move all the stuff inside it into your EFP folder. Let it overwrite if it asks.
-	 - Go back up a folder level (if you don't know how just close 7zip and reopen the `Escape From Pripyat 2.0.7z`). Now open the `move_contents_into_MO2_folder` and move everything inside it into your EFP folder. Let it overwrite if it asks.
+	 - Now open the `move_contents_into_MO2_folder` and move everything inside it into your EFP folder. Let it overwrite if it asks.
 
 - Open the `Mod.Organizer-2.4.2.7z` with 7zip.
 	 - Move all the stuff inside the `Mod.Organizer-2.4.2.7z` into your EFP folder. Let it overwrite if it asks.
 	 
 - Open the `EFP installer.7z` using 7zip.
-     - Move all the stuff inside the `EFP installer.7z` into your EFP folder. Let it overwrite if it asks.
+     - Inside of it, open the `EFP Installer` folder.
+     - Find the `downloads`, `EFP_Temp`, `mods`, `tools`, `EFP_Mod_Downloader`, and `EFP_Mod_Installer` then move all of those things into your EFP folder. Let it overwrite if it asks.
 
 - There's one more important mod that we weren't allowed to include in the modpack download. Instead, we have an automated way for you to download that mod from its original moddb page.
 	 - Open your EFP folder and double-click the `EFP_Mod_Downloader.bat`. A command window will pop up. Press any key to begin the download. This will open your web browser and automatically download the required mod .zip file. There will be a brief pause before the download starts.
