@@ -1,8 +1,7 @@
 
 ### HOW TO INSTALL EFP FROM SCRATCH:
-### ALL STEPS ARE IMPORTANT!
-### BE PATIENT AND READ CAREFULLY!
-### IT'S EASIER THAN IT LOOKS
+### All Steps Are Important! Please Be Patient And Read Carefully, It's Easier Than It Seems!
+### Video guide here, (first half of video is installation, second half is recommended settings) https://youtu.be/bgiEZSRVe0I
 
 ### (Step 0.) Preparations
 
