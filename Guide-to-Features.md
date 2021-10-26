@@ -28,6 +28,7 @@
    - If you're trying to fill a specific magazine within a stack, click on the stack to show the individual magazines from that stack at the bottom-center of your inventory screen and drag ammo onto the magazine you want to fill.
    - You can add multiple types of ammo (FMJ, AP, HP, etc) to the same magazine. When you want to change ammunition type for your weapon, the ammo-switcher key/wheel will only show ammo types inside the magazines in your loadout. If a magazine has multiple ammo types inside of it, the ammo-switcher will classify the magazine as having the first type of ammo you filled it with.
 - If you want to remove a magazine from a weapon without reloading the weapon, right-click the weapon icon in your inventory and select 'Eject Magazine'.
+- Weapon upgrades that "increase ammo capacity" LITERALLY DO NOTHING. They're a waste of money. Your magazines won't magically grow a few centimeters. Don't be fooled by technicians/mechanics trying to rip you off, be smarter than that ;]
 
 ### Weapon Repairs and Weapon Jam mechanics are changed by [Weapon Parts Overhaul](https://www.moddb.com/mods/stalker-anomaly/addons/weapon-parts-overhaul):
 - In EFP your weapons will have two types of conditions.
