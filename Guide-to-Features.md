@@ -31,6 +31,7 @@
 - Weapon upgrades that "increase ammo capacity" LITERALLY DO NOTHING. They're a waste of money. Your magazines won't magically grow a few centimeters. Don't be fooled by technicians/mechanics trying to rip you off, be smarter than that ;]
 
 ### Weapon Repairs and Weapon Jam mechanics are changed by [Weapon Parts Overhaul](https://www.moddb.com/mods/stalker-anomaly/addons/weapon-parts-overhaul):
+- If you can't be bothered to read, look at this instructional video: https://youtu.be/nEDtEAhKRZk
 - In EFP your weapons will have two types of conditions.
    - The first type of weapon condition is your 'Overall Condition' (the condition that shows on your entire weapon in your inventory). Your Overall Condition is like the cleanliness of your gun. The better your overall condition, the slower the parts of your weapon wear down. **Overall Condition does not cause weapon jams.**
    - The second type of weapon condition is your 'Part Conditions'. Each part of your weapon has a separate condition bar, right-click your weapon and select 'details' to open a window that lists your part conditions. In EFP **your part conditions are what cause jams**. So this means that even if your overall condition is high, you will still jam if you have bad part conditions.
