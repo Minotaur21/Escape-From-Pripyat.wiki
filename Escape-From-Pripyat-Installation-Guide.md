@@ -1,6 +1,3 @@
-### HOW TO INSTALL EFP 
-
-***
 ### Important Requirements
 
 - Make sure **Windows 10** is updated with Security Updates.
