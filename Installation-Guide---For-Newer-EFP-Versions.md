@@ -12,7 +12,7 @@
 ### Step 1 - Create EFP Folder
 
 - Choose a drive to install EFP. The drive needs at least 60 Gb of free space.
-     - ![Making EFP Folder](https://imgur.com/NcN1kTA)
+![Making EFP Folder](https://imgur.com/NcN1kTA)
      - Make a new folder named `EFP` **near the start of you drive**.
      - **For example**: I want to install to `C:` drive so my `EFP` folder is in `C:\Games\EFP`
      - **Do not create `EFP` folder on your Desktop, Downloads, Documents, or any other user-specific folder!**
@@ -21,7 +21,7 @@
 
 - **You need a fresh Anomaly installation, even if you have Anomaly already.** This is to prevent mods breaking.
 - Download latest Anomaly: https://www.moddb.com/mods/stalker-anomaly/downloads/stalker-anomaly-151
-- ![Extracting Anomaly](https://imgur.com/gCQEbvG)
+![Extracting Anomaly](https://imgur.com/gCQEbvG)
 - USE **7ZIP** to extract directly into EFP folder. The path for **AnomalyLauncher.exe** needs to be `...\EFP\AnomalyLauncher.exe`
 
 ### Step 3 - Installing EFP Modpack Files
@@ -29,24 +29,25 @@
 - To download EFP, go to EFP Discord Rules channel: https://discord.gg/m6tprK9nNc
      - Click on the emoji at the bottom of the page. This will give you access to the Download Links channel
      - Go to the Download Links channel and download the most recent EFP version.
-- ![Extracting EFP](https://imgur.com/oyxqaAR)
+![Extracting EFP](https://imgur.com/oyxqaAR)
 - USE **7ZIP** to extract directly into EFP folder. The path for ModOrganizer.exe needs to be `...\EFP\ModOrganizer.exe`
      - **If have Windows Insider mode**, download this fix too and extract directly into your EFP folder: https://github.com/ModOrganizer2/modorganizer/files/6160977/usvfs-insider-v2.zip
 
 ### Step 4 - Installing EFP
 
-- ![Selecting the Installer](https://imgur.com/8qoQLVC)   ![Running the Installer](https://imgur.com/N9oPmFH)
+![Selecting the Installer](https://imgur.com/8qoQLVC)
+![Running the Installer](https://imgur.com/N9oPmFH)
 - In your EFP folder double-click the `Install EFP.bat`. The installer will open, press any key to continue.
 - ![Running the Shortcut](https://imgur.com/HTxIpJT)
 - When the Installer is finished, there will be a "Launch EFP" shortcut on your Desktop. Run the shortcut as Administrator.
-- ![Setting Up EFP](https://imgur.com/chU6nGv)
+![Setting Up EFP](https://imgur.com/chU6nGv)
 - The first time you use the shortcut you will get an Error message. Press "OK". A new window will pop up.
 - In the new window click on `Show All Supported Games` near the bottom-left. Then select `STALKER Anomaly` from the list.
 - A folder window **will already be set to your EFP folder so just click on the `Select Folder` button near the bottom-right.**
      - If it says game not found, then you probably clicked on another folder by accident.
        - If this happens just close everything and use the "Launch EFP" shortcut to restart.
        - This time find your EFP folder and click on it, then click the "Select Folder" button.
-- ![Setting Up Anomaly Launcher](https://imgur.com/ghXqbr6)
+![Setting Up Anomaly Launcher](https://imgur.com/ghXqbr6)
 - The Anomaly launcher will start. In the launcher do the following:
      - Select your `DirectX` version.
      - Select `AVX CPU` if your PC is newer than 2015. This helps performance.
