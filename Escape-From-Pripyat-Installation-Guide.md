@@ -66,3 +66,12 @@
        - `M` is hardcoded to **Shout**
        - `H` is hardcoded to **Health Screen**
        - `/` is hardcoded to **Minimap**
+***
+### You Can Only Start EFP Using The Shortcut Or By Running ModOrganizer.exe
+- **AnomalyLauncher.exe will not start EFP!**
+     - AnomalyLauncher will only run the vanilla game. EFP mods are only applied when using the shortcut or running Mod Organizer.
+- **ONCE AGAIN YOU MUST USE THE SHORTCUT OR USE MODORGANIZER.EXE!**
+     - EFP does not install mods into your Anomaly gamedata folder. It uses Mod Organizer to create a virtual folder system
+     - The Shortcut is just a quick way of using Mod Organizer to load EFP mods.
+- You can run EFP using Mod Organizer yourself without the Shortcut by going into your `EFP` folder and double-clicking `ModOrganizer.exe`
+     - In the Mod Organizer window at the top-right there will be a button called 'Run'. Make sure that 'Anomaly Launcher' is written in the box next to the Run button, then click 'Run' to start EFP.
