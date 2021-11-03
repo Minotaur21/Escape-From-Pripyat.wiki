@@ -14,12 +14,12 @@
 ![Making EFP Folder](https://imgur.com/NcN1kTA.png)
      - Make a new folder named `EFP` **near the start of you drive**.
      - **For example**: I want to install to `C:` drive so my `EFP` folder is in `C:\Games\EFP`
-     - **Do not create `EFP` folder on your Desktop, Downloads, Documents, or any other user-specific folder!**
+     - **DO NOT CREATE `EFP` folder in Program Files, Desktop, Downloads, Documents, or any other user-specific folder!**
 
 ***
 ### Step 2 - Installing Vanilla Anomaly Files
 
-- **You need a fresh Anomaly installation, even if you have Anomaly already.** This is to prevent mods breaking.
+- **You need a fresh Anomaly installation, even if you have Anomaly already.** This is to prevent conflicting files or settings from previous mods and playthroughs.
 - Download latest Anomaly: https://www.moddb.com/mods/stalker-anomaly/downloads/stalker-anomaly-151
 - USE **7ZIP** to extract directly **into** EFP folder. This means if you open EFP folder then **AnomalyLauncher.exe** needs to be directly inside it.
      - Path for **AnomalyLauncher.exe** should be `...\EFP\AnomalyLauncher.exe`
