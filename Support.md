@@ -1,6 +1,6 @@
 ### The EFP Discord is the best place to find support quickly: https://discord.gg/vbWwuvMSTN
 ***
-### Remember to install ALL updates and fixes found in the Download Links channel in the EFP Discord
+### Remember to install ALL hotfixes in the Hotfixes channel and ALL updates in the Download Links channel of the EFP Discord
 ***
 ### Crashes
 - If you crash, post your `.log` file to the EFP Discord's Bug Reports channel.
