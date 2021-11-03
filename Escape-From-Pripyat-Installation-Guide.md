@@ -34,7 +34,7 @@
 - USE **7ZIP** to extract directly **into** EFP folder. This means if you open EFP folder then **ModOrganizer.exe** needs to be directly inside it.
      - Path for **ModOrganizer.exe** should be `...\EFP\ModOrganizer.exe`
 ![Extracting EFP](https://imgur.com/oyxqaAR.png)
-     - **If have Windows Insider mode**, download this fix and extract into EFP folder: https://github.com/ModOrganizer2/modorganizer/files/6160977/usvfs-insider-v2.zip
+- **If have Windows Insider mode**, download this fix and extract into EFP folder: https://github.com/ModOrganizer2/modorganizer/files/6160977/usvfs-insider-v2.zip
 
 ***
 ### Step 4 - Setting Up EFP
