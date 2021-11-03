@@ -28,7 +28,7 @@
 ***
 ### Step 3 - Installing EFP Modpack Files
 
-- To download EFP, go to EFP Discord Rules channel: https://discord.gg/m6tprK9nNc
+- To download EFP, go to EFP Discord Rules channel: https://discord.gg/vbWwuvMSTN
      - Click on the emoji at the bottom of the page. This will give you access to the Download Links channel
      - Go to the Download Links channel and download the latest version of EFP.
 - USE **7ZIP** to extract directly **into** EFP folder. This means if you open EFP folder then **ModOrganizer.exe** needs to be directly inside it.
