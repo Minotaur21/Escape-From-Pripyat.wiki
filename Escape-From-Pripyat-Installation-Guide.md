@@ -61,7 +61,7 @@
      - Select `Reset graphics settings` and type in your screen resolution. Fullscreen recommended for performance.
      - Select `Delete shader cache`
 - Press `Play` to start your game. All gameplay settings are already configured. You might want to change your graphical settings and keybinds.
-     - Most keybinds can be changed in-game, but a few keybinds are hardcoded. Read Guide to Features to change them.
+     - Most keybinds can be changed in-game, but a few keybinds are hardcoded. Read [How To Change These Keybinds](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support#changing-hardcoded-keybinds) if you really want to change them.
        - `C` is hardcoded to **Quick Melee**
        - `M` is hardcoded to **Shout**
        - `H` is hardcoded to **Health Screen**
