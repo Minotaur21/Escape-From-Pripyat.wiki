@@ -8,4 +8,4 @@
 
 ## [Support](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support)
 
-## [Credits 2.x](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Credits---EFP-2.x)
+## [EFP Credits](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/EFP-Credits)
