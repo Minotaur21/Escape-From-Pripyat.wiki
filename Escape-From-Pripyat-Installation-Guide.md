@@ -54,10 +54,12 @@
        - If this happens just close everything and use the "Launch EFP" shortcut to restart.
        - This time find your EFP folder and click on it, then click the "Select Folder" button.
 
-![Setting Up Anomaly Launcher](https://imgur.com/ghXqbr6.png)
+![Setting Up Anomaly Launcher](https://imgur.com/1cu5XHh.png)
 - The Anomaly launcher will start. In the launcher do the following:
      - Select your `DirectX` version.
      - Select `Support for AVX CPU` if your PC is newer than 2015. This helps performance.
+     - Choose if you want `Debug mode` or not.
+     - If you have Out of Memory errors, turn off `Prefetch Sounds`. Otherwise keep it on for performance.
      - Select `Reset graphics settings` and type in your screen resolution. Fullscreen recommended for performance.
      - Select `Delete shader cache`
 - Press `Play` to start your game. All gameplay settings are already configured. You might want to change your graphical settings and keybinds.
