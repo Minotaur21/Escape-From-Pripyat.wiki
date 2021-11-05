@@ -1,3 +1,5 @@
+### Video Version of This Guide: https://youtu.be/iC2PH5cTBVo
+
 ### Important Requirements
 
 - Make sure **Windows 10** is updated with Security Updates.
