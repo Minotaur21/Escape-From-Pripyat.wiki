@@ -6,7 +6,7 @@
 **Although EFP is by no means an alternative to Tarkov single-player, it certainly draws inspiration from EFT in more than name only.**
 - Combat is challenging, enemies are smarter, and the Zone is worthy of fear.
 - Gameplay is designed to be harsh but fair, placing increased focus on preparation before you venture into danger.
-- You will need to manage your health, ammo, weapons, and resources with greater detail.
+- You will need to manage your health, ammo, weapons, and resources in greater detail.
 - Anomaly will no longer feel like an arcade shooter. The passing of each day will feel like its own little victory.
 
 **PLEASE VISIT THE DISCORD for downloads, updates, fixes, and support:** [Discord Link](https://discord.gg/vbWwuvMSTN)
