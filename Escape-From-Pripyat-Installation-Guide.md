@@ -16,7 +16,7 @@
 ![Making EFP Folder](https://imgur.com/NcN1kTA.png)
      - Make a new folder named `EFP` **near the start of you drive**.
      - **For example**: I want to install to `C:` drive so my `EFP` folder is in `C:\Games\EFP`
-     - **DO NOT CREATE `EFP` folder in Program Files, Desktop, Downloads, Documents, or any other user-specific folder!**
+     - **DO NOT CREATE `EFP` folder in Onedrive, Program Files, Desktop, Downloads, Documents, or any other user-specific folder!**
 
 ***
 ### Step 2 - Installing Vanilla Anomaly Files
