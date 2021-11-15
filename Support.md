@@ -22,25 +22,25 @@
 ### Changing Hardcoded Keybinds
 - The reason you can't change these keybinds in-game is because they're written into mod scripts. But you can edit the scripts!
 - To change your Quick Melee key
-   - Open `EFP\mods\Quickmelee Edit\gamedata\scripts` folder and open `quickdraw.script` using notepad.
-   - Find the line that says `if (key == 46)`
-   - The number 46 is the **key NUMBER** for the `C` key. To change it to another key you need to find the key number from this website: https://geck.bethsoft.com/index.php?title=Template:DirectX_Scancodes
-   - Once you change the number, save and close.
+   - Find your `quickdraw.script` and open it using **notepad** ([How To Find A File](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support/_edit#how-to-find-an-efp-file-with-mod-organizer))
+   - Find the line that says `if (key == 46)` (Press `Ctrl+F` to search)
+   - The number 46 is the **INTEGER** for the `C` key. To change it to a new key, find that key's **INTEGER** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes)
+   - Once you change the key number, save and close.
 - To change your Shout / Taunt key
-   - Open `EFP\mods\Scream At Them Base\gamedata\scripts` folder and open `screamback.script` using notepad.
-   - Find the line that says `if dik == DIK_keys.DIK_M`
-   - DIK_M is the **key CODE** for the `M` key. To change it to another key you need to find the key code from this other website: https://community.bistudio.com/wiki/DIK_KeyCodes
+   - Find your `screamback.script` and open it using **notepad** ([How To Find A File](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support/_edit#how-to-find-an-efp-file-with-mod-organizer))
+   - Find the line that says `if dik == DIK_keys.DIK_M` (Press `Ctrl+F` to search)
+   - DIK_M is the **DIK ID** for the `M` key. To change it to a new key, you need to find that key's **DIK ID** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes)
    - Once you change the key code, save and close.
 - To change your Minimap Toggle key
-   - Open `EFP\mods\Minimap Toggle\gamedata\scripts` folder and open `mini_map_toggle.script` using notepad.
-   - Find the line that says `if (key ~= DIK_keys.DIK_SLASH)`
-   - DIK_SLASH is the **key CODE** for the `/` key. To change it to another key you need to find the key code from this same website as above: https://community.bistudio.com/wiki/DIK_KeyCodes
+   - Find your `mini_map_toggle.script` and open it using **notepad** ([How To Find A File](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support/_edit#how-to-find-an-efp-file-with-mod-organizer))
+   - Find the line that says `if (key ~= DIK_keys.DIK_SLASH)` (Press `Ctrl+F` to search)
+   - DIK_SLASH is the **DIK ID** for the `/` key. To change it to a new key, you need to find that key's **DIK ID** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes)
    - Once you change the key code, save and close.
 ***
-### Notes about performance
+### Notes About Performance
 - All tips and patches to raise performance are posted on the EFP Discord. Be sure to check there every so often to get the latest improvements.
-
-
-
-
-
+***
+### How To Find An EFP File With Mod Organizer
+- See the picture below. This example shows a script file, but you can follow the same steps to search for any EFP mod file.
+- **The file you're looking for will be in the GAMEDATA FOLDER, NOT THE MODS FOLDER**
+- ![Finding EFP File](https://imgur.com/YT4yNyK.png)
