@@ -24,17 +24,22 @@
 - To change your Quick Melee key
    - Find your `quickdraw.script` and open it using **notepad** ([How To Find A File](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support/_edit#how-to-find-an-efp-file-with-mod-organizer))
    - Find the line that says `if (key == 46)` (Press `Ctrl+F` to search)
-   - The number 46 is the **INTEGER** for the `C` key. To change it to a new key, find that key's **INTEGER** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes)
+   - The number `46` is the **INTEGER** for the `C` key. To change it to a new key, find that key's **INTEGER** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes) and replace `46`
    - Once you change the key number, save and close.
 - To change your Shout / Taunt key
    - Find your `screamback.script` and open it using **notepad** ([How To Find A File](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support/_edit#how-to-find-an-efp-file-with-mod-organizer))
    - Find the line that says `if dik == DIK_keys.DIK_M` (Press `Ctrl+F` to search)
-   - DIK_M is the **DIK ID** for the `M` key. To change it to a new key, you need to find that key's **DIK ID** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes)
+   - `DIK_M` is the **DIK ID** for the `M` key. To change it to a new key, you need to find that key's **DIK ID** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes) and replace `DIK_M`
    - Once you change the key code, save and close.
 - To change your Minimap Toggle key
    - Find your `mini_map_toggle.script` and open it using **notepad** ([How To Find A File](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support/_edit#how-to-find-an-efp-file-with-mod-organizer))
    - Find the line that says `if (key ~= DIK_keys.DIK_SLASH)` (Press `Ctrl+F` to search)
-   - DIK_SLASH is the **DIK ID** for the `/` key. To change it to a new key, you need to find that key's **DIK ID** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes)
+   - `DIK_SLASH` is the **DIK ID** for the `/` key. To change it to a new key, you need to find that key's **DIK ID** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes) and replace `DIK_SLASH`
+   - Once you change the key code, save and close.
+- To change your Health Screen Toggle key
+   - Find your `zzz_player_injuries.script` and open it using **notepad** ([How To Find A File](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support/_edit#how-to-find-an-efp-file-with-mod-organizer))
+   - Find the line that says `if dik == DIK_keys.DIK_H` (Press `Ctrl+F` to search)
+   - `DIK_H` is the **DIK ID** for the `H` key. To change it to a new key, you need to find that key's **DIK ID** from [this website](https://community.bistudio.com/wiki/DIK_KeyCodes) and replace `DIK_H`
    - Once you change the key code, save and close.
 ***
 ### Notes About Performance
