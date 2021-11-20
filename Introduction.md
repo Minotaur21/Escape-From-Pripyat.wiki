@@ -19,7 +19,6 @@ EFP is made to be modular, meaning that you can remove mods or add new mods easi
 https://youtu.be/mUXZ2hdlsQw
 
 **Additional UHD gameplay videos, courtesy of "4K HDR RTX Gaming & Benchmark Channel":**
-https://youtu.be/gSQagmFbhmE
-https://youtu.be/q6-uqs7Jm2c
+https://youtu.be/xl6s_QVdMM8
 
 This pack was first inspired by the Agressor Modpack, created by "Waw raw": https://youtu.be/RAX_0GMzljE
