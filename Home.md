@@ -1,1 +1,1 @@
-All EFP-related stuff moved to EFP Discord: discord.gg/stalker-efp
+# All EFP-related stuff moved to [EFP Discord](discord.gg/stalker-efp)
