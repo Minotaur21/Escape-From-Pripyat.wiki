@@ -5,5 +5,3 @@
 ## [Guide to Features](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Guide-to-Features)
 
 ## [Support](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/Support)
-
-## [EFP Credits](https://github.com/Minotaur21/Escape-From-Pripyat/wiki/EFP-Credits)
