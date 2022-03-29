@@ -1,1 +1,1 @@
-Welcome to the Escape-From-Pripyat wiki!
+All EFP-related stuff moved to EFP Discord: discord.gg/stalker-efp
