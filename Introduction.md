@@ -9,7 +9,7 @@
 - You will need to manage your health, ammo, weapons, and resources in greater detail.
 - Anomaly will no longer feel like an arcade shooter. The passing of each day will feel like its own little victory.
 
-**PLEASE VISIT THE DISCORD for downloads, installation guides, updates, and support:** [EFP Discord](discord.gg/stalker-efp)
+**PLEASE VISIT THE DISCORD for downloads, installation guides, updates, and support:** [EFP Discord](https://discord.gg/FGD27k7PMN)
 
 EFP is made to be modular, meaning that you can remove mods or add new mods easily if you have familiarity with Mod Organizer.
 - Each mod is separated into its own folder, and each patch or edit provided by EFP is separated from the mods it overwrites. This makes it easier for you to customize your experience how you'd like.
