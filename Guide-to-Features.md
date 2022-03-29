@@ -1,4 +1,4 @@
-### This list is old and incomplete. A comprehensive list of major gameplay features is found in the [EFP Discord](discord.gg/stalker-efp)
+### This list is old and incomplete. A comprehensive list of major gameplay features is found in the [EFP Discord](https://discord.gg/FGD27k7PMN)
 ***
 ### We use [EFT Medic Item Overhaul](https://www.moddb.com/mods/stalker-anomaly/addons/eft-medic-item-overhaul-for-151)
 Watch this video for an overview: https://youtu.be/bScPAYHfIoQ?t=31
