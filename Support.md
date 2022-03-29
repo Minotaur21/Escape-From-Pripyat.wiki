@@ -1,4 +1,4 @@
-### The [EFP Discord](discord.gg/stalker-efp) is the best place to find support quickly
+### The [EFP Discord](https://discord.gg/FGD27k7PMN) is the best place to find support quickly
 ***
 ### Remember to install ALL updates found in the EFP Discord
 ***
