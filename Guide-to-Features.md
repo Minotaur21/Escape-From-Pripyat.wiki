@@ -1,4 +1,4 @@
-### All useful gameplay features.
+### This list is old and incomplete. A comprehensive list of major gameplay features is found in the [EFP Discord](discord.gg/stalker-efp)
 ***
 ### We use [EFT Medic Item Overhaul](https://www.moddb.com/mods/stalker-anomaly/addons/eft-medic-item-overhaul-for-151)
 Watch this video for an overview: https://youtu.be/bScPAYHfIoQ?t=31
@@ -60,9 +60,6 @@ Watch this video for an overview: https://youtu.be/nEDtEAhKRZk
 - If you are out of power while wearing an exoskeleton, you will become extremely slow. Bind the Power Check key to see how much charge you have left.
 ***
 ### Crafting Changes:
-- Ammo crafting has been changed by [Ammo Maker](https://www.moddb.com/mods/stalker-anomaly/addons/ammo-maker-200-boxe).
-   - You can only craft ammo if you have the correct caliber bullet and casing, as well as gunpowder and the correct type of primer.
-- All recipes are available from the start. Recipes will no longer show up as loot. Finding the proper components to craft high-tier items will still be difficult.
 - You can use the toolkit directly from your without needing a workbench; 'Right-Click -> Use' on a toolkit to open up the workbench menu just like if you were using an actual workbench.
 - Workbenches now come with their own crafting kits, meaning you will no longer need to spend a crafting kit each time you want to craft, repair, replace parts, or upgrade.
 ***
